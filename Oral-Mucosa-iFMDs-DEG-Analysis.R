@@ -6,8 +6,10 @@ library(vsn)
 library(RColorBrewer)
 library(ggrepel)
 
+# download the 2026-04-22_IFMD_NHPs_HTSeq_Gene_counts file to your desktop or another location
+# update the read table command below to reflect the file's location
 # read in non-transformed, non-normalized counts from Partek feature counting
-counts <- read.table("C:/Users/ioana/UW/Woodrow Dataverse - Tobos, Ioana/01_Projects/NHP Flu DNA & CoVid RNA Microneedles/RNAseq Dendrogram/Hladik-Lab-Analyses/First Pass Analysis/2026-04-22_IFMD_NHPs_HTSeq_Gene_counts_new_adapter_seq.txt",
+counts <- read.table("C:/Users/ioana/desktop/2026-04-22_IFMD_NHPs_HTSeq_Gene_counts.txt",
     sep = "\t", head = TRUE)
 
 # update based on the size/shape of your count matrix
